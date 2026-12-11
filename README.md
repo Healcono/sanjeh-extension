@@ -20,8 +20,11 @@ A one-click credibility checklist and trust score for health web pages. Persian,
 
 این معیارها از ابزارهای شناخته‌شدهٔ ارزیابی اطلاعات سلامت (مثل DISCERN، اصول HONcode و آزمون CRAAP) الهام گرفته‌اند. نمره راهنماست، نه حکم قطعی و نه جایگزین نظر پزشک.
 
-## نصب برای آزمایش
-1. zip را باز کن. 2. در `chrome://extensions` حالت Developer mode را روشن کن. 3. «Load unpacked» و انتخاب پوشهٔ `sanjeh-extension`. 4. یک صفحهٔ سلامت باز کن و روی آیکون سنجه بزن.
+## دریافت و نصب
+1. فایل [sanjeh-extension.zip](https://github.com/Healcono/sanjeh-extension/releases/latest/download/sanjeh-extension.zip) را دانلود و از حالت فشرده خارج کن.
+2. در کروم یا اج آدرس `chrome://extensions` (در اج `edge://extensions`) را باز کن و «Developer mode» را روشن کن.
+3. روی «Load unpacked» بزن و پوشهٔ `sanjeh-extension` را انتخاب کن.
+4. آیکون سنجه را از منوی پازل 🧩 سنجاق کن، یک صفحهٔ سلامت باز کن و روی آیکون بزن.
 
 ## حریم خصوصی
 سنجه فقط دسترسی `activeTab` و `scripting` دارد: صفحه فقط وقتی خودت روی آیکون می‌زنی و فقط روی همین دستگاه خوانده می‌شود. هیچ داده‌ای ارسال یا ذخیره نمی‌شود و سروری در کار نیست.
